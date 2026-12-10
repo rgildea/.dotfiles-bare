@@ -76,6 +76,8 @@ All commits follow [Conventional Commits](https://www.conventionalcommits.org/) 
 
 Aliases: `cfg`, `cadd`, `cstat`, `clog`, `cdiff`, `cgp`
 
+**Never run `cadd -A`, or `cadd .` from `~`.** The work tree is `$HOME`, so git scans the entire home directory and appears to hang. Use `cadd -u` (tracked files) or `cadd <file>` (new files).
+
 ## Tools & Aliases
 
 80+ aliases for modern CLI tools (`bat`, `eza`, `ripgrep`, `fd`, etc.) plus git shortcuts. Run `halpme shell` or `halpme git` for the full reference, or `als <pattern>` to search.

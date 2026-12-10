@@ -41,7 +41,7 @@ alias docs="cd ~/Documents"
 
 # dotfiles
 alias cadd="config add"
-alias cac="config add . && config commit -m"
+alias cac="config add -u && config commit -m"
 alias cdiff="config diff"
 alias cfg='config'
 alias cfix="config commit -am"

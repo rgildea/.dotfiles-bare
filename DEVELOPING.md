@@ -16,6 +16,8 @@ This is a **bare git repository**. Never use raw `git` commands from the home di
 
 Aliases: `config`, `cfg`, `cadd`, `cstat`, `clog`, `cdiff`, `cgs` (status -sb), `cgp` (push)
 
+**Never run `cadd -A`, or `cadd .` from `~`.** The work tree is `$HOME`, so git scans the entire home directory and appears to hang. Use `cadd -u` (tracked files) or `cadd <file>` (new files).
+
 **Always use the most compact alias available.** Prefer `cfg` over `config`; prefer `cadd`, `cdiff`, `cstat`, `clog`, `cgp` over their longer forms.
 
 ### Commit Messages
