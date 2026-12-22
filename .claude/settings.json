@@ -5,7 +5,7 @@
     "claude-md-management@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": true,
     "pyright-lsp@claude-plugins-official": true,
-    "cc-plugin-you-should-know@builtin": true,
+    "cc-plugin-you-should-know@builtin": true
   },
   "extraKnownMarketplaces": {
     "knowledge-work-plugins": {
