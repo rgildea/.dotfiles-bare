@@ -1,6 +1,7 @@
 tap "1password/tap", trusted: true
 tap "cirruslabs/cli", trusted: true
-# Flexible, feature-rich Zsh plugin manager
+tap "supabase/tap"
+# Plugin manager for zsh, inspired by antigen and antibody
 brew "antidote"
 # Official Amazon AWS command-line interface
 brew "awscli"
@@ -30,6 +31,8 @@ brew "dust"
 brew "eza"
 # Simple, fast and user-friendly alternative to find
 brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GNU awk utility
@@ -40,6 +43,8 @@ brew "gh"
 brew "git"
 # Syntax-highlighting pager for git and diff output
 brew "git-delta"
+# Audit git repos for secrets
+brew "gitleaks"
 # Open-source GitLab command-line tool
 brew "glab"
 # Render markdown on the CLI
@@ -104,6 +109,8 @@ brew "zsh-completions"
 brew "zsh-syntax-highlighting"
 # Run macOS and Linux VMs on Apple Hardware
 brew "cirruslabs/cli/tart"
+# Supabase CLI
+brew "supabase/tap/supabase", trusted: true
 # Password manager that keeps all passwords secure behind one password
 cask "1password"
 # Command-line interface for 1Password
@@ -112,8 +119,11 @@ cask "1password-cli"
 cask "clion"
 # Voice and text chat software
 cask "discord"
+# Monaspace coding typefaces patched with Nerd Fonts icons
 cask "font-monaspace-nf"
+# Monaspace patched with Nerd Fonts developer icons
 cask "font-monaspice-nerd-font"
+# Supplementary Noto font for pictographs, dingbats and other Unicode symbols
 cask "font-noto-sans-symbols-2"
 # Set of tools to manage resources and applications hosted on Google Cloud
 cask "gcloud-cli"
@@ -214,6 +224,10 @@ vscode "yy0931.gitconfig-lsp"
 vscode "zignd.html-css-class-completion"
 go "github.com/bootdotdev/bootdev"
 cargo "tree-sitter-cli"
+uv "pyright"
 npm "@openai/codex"
+npm "cf"
 npm "corepack"
 npm "csv2bind"
+npm "typescript-language-server"
+npm "typescript"
