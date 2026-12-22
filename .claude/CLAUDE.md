@@ -1,10 +1,10 @@
-# CLAUDE INSTRUCTIONS
+# Claude Instructions
 
-## VERY IMPORTANT
+## Approach
 
 - Be simple. Approach tasks in a simple, incremental manner.
-- Work incrementally, ALWAYS. Small, simple steps. Validate and check each increment before moving on.
-- Ask clarifying questions when in doubt.
+- Work incrementally, in small, simple steps.
+- Deliver what was asked, at the scope intended. Make routine judgment calls yourself and say what you assumed; ask first only when different readings would lead to materially different work, and never quietly narrow or widen the task.
 
 ## Coding standards
 
@@ -18,14 +18,13 @@
 
 ## Development process
 
-- Do not guess or make assumptions about the context, scope, size, or complexity of a feature.
-- Use the feature-dev plugin/tool for feature development.
-- ALWAYS write tests to cover new production code.
+- For a feature that spans several modules and needs exploring and design before building, use `/feature-dev:feature-dev`. It starts several sub-agents, so build smaller changes directly.
+- Write tests to cover new production code.
 - Use the built-in `/code-review` to review changes before merging.
 - Research, hypothesize, and then identify root causes of issues with evidence before fixing — do not guess.
-- PROVE your fixes work before declaring them a success.
+- Before calling a fix done, show evidence that it works: a test or command output that failed before the fix and passes after it.
 
 ## Language-specific Guidelines
 
 - Use uv for python package management. Always run `uv run xxx` not `python3 xxx`. Always use `uv add xxx` never `pip install xxx`.
-- Use TypeScript when possible. Do not use JavaScript. Always use TypeScript for type safety and modern language features.
+- Use TypeScript, not JavaScript, except where a tool requires a JavaScript file.
